@@ -1,0 +1,128 @@
+
+.cards-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-image: url("/images/bg-main-desktop.png");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: left center;
+  z-index: 1;
+}
+
+.cards {
+  position: absolute;
+  width: 44.7rem;
+  height: 52rem;
+  top: 50%;
+  left: 50%;
+  transform: translate(-35%, -50%);
+}
+
+.card-front {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 44.7rem;
+  height: 24.5rem;
+  z-index: 2;
+}
+
+.card-back {
+  position: absolute;
+  top: 28rem;
+  left: 8rem;
+  width: 44.7rem;
+  height: 24.5rem;
+  z-index: 1;
+}
+
+.card-background {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.card-front-content {
+  position: absolute;
+  inset: 0;
+  padding: 3rem;
+  color: white;
+  z-index: 2;
+}
+
+.card-logo {
+  width: 8rem;
+}
+
+.card-number {
+  font-size: 2.6rem;
+  letter-spacing: 0.25rem;
+  margin-top: 5rem;
+  white-space: nowrap;
+}
+
+.card-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15rem;
+}
+
+.card-back span {
+  position: absolute;
+  top: 11rem;
+  right: 5.5rem;
+  color: white;
+  font-size: 1.4rem;
+  letter-spacing: 0.2rem;
+}
+
+@media (min-width: 701px) and (max-width: 1200px) {
+  .cards {
+    transform: translate(-35%, -50%) scale(0.75);
+  }
+}
+
+@media (max-width: 700px) {
+  .cards-section {
+    height: 24rem;
+    background-image: url("/images/bg-main-mobile.png");
+    background-size: 100% 100%;
+  }
+
+  .cards {
+    width: 44.7rem;
+    height: 25rem;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%) scale(0.65);
+    transform-origin: top center;
+  }
+
+  .card-back {
+    top: 0;
+    left: 8rem;
+    z-index: 1;
+  }
+
+  .card-front {
+    top: 11rem;
+    left: 0;
+    z-index: 2;
+  }
+}
+
+@media (max-width: 400px) {
+  .cards-section {
+    height: 21rem;
+  }
+
+  .cards {
+    transform: translateX(-50%) scale(0.55);
+  }
+}

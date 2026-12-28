@@ -1,0 +1,87 @@
+
+.form {
+  width: 100%;
+  max-width: 38rem;
+}
+
+.form-bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.date-group {
+  min-width: 0;
+}
+
+.date-group > label {
+  display: block;
+  font-size: 1.2rem;
+  font-weight: bold;
+  letter-spacing: 0.15rem;
+  margin-bottom: 1rem;
+  color: #21092f;
+}
+
+.date-inputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.date-inputs .input-group {
+  margin-bottom: 0;
+}
+
+.form-bottom > .input-group {
+  margin-bottom: 0;
+}
+
+.confirm-btn,
+.success button {
+  width: 100%;
+  padding: 1.5rem;
+  background: #21092f;
+  color: white;
+  border: none;
+  border-radius: 0.8rem;
+  font-size: 1.6rem;
+  cursor: pointer;
+  margin-top: 2rem;
+  transition: background 0.2s;
+}
+
+.confirm-btn:hover,
+.success button:hover {
+  background: #6348fe;
+}
+
+.success {
+  text-align: center;
+  max-width: 38rem;
+  width: 100%;
+}
+
+.success-icon {
+  width: 7rem;
+  height: 7rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6348fe, #21092f);
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 3rem;
+  margin: 0 auto 3rem;
+}
+
+.success h1 {
+  font-size: 2.8rem;
+  letter-spacing: 0.3rem;
+  margin-bottom: 1.5rem;
+}
+
+.success p {
+  font-size: 1.6rem;
+  color: #8e8593;
+}
